@@ -1,0 +1,31 @@
+
+.header{
+  height: 60vh;
+  width: 100%;
+  background-image: url('https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZcX_CQ4WkCynDc00WaN2An5a88WLexpaMwHicIUjK0OfEqEyx');
+  background-size: cover;
+  clip-path: polygon(0 0, 100% 0%, 100% 72%, 0% 100%);
+}
+
+.banner h2{
+  font-size: 3rem;
+  color: white;
+  font-weight: bold;
+}
+
+.banner h3{
+  font-size: 1rem;
+  color: white;
+}
+
+.content{
+  padding: 3rem 0 4rem;
+  background: #f8fafc;
+}
+
+.content-container{
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+

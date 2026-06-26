@@ -1,0 +1,6 @@
+- [x] Implement sorting by price (asc/desc) with dropdown in src/components/IdeaList.tsx
+- [x] Implement show per page dropdown (5/10/20/50) and wire to pagination in src/components/IdeaList.tsx
+- [x] Fix “Showing x-y of z” label range calculation
+- [x] Update pagination slicing to use dynamic pageSize and sorted list
+- [x] Add minimal CSS styling for the new controls in src/components/IdeaList.css
+- [ ] Run dev/build to verify TypeScript compiles and UI works
