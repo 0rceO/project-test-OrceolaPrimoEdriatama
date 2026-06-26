@@ -44,19 +44,25 @@ export default function IdeaList() {
   const fetchIdeas = async () => {
     try {
         const params = new URLSearchParams({
-            "page[number]": page.toString(),
-            "page[size]": pageSize.toString(),
-            append: "small_image,medium_image",
-            sort: sortOrder === "asc"
-            ? "published_at"
-            : "-published_at",
+          "page[number]": page.toString(),
+          "page[size]": pageSize.toString(),
+          append: "small_image,medium_image",
+          sort: sortOrder === "asc"
+          ? "published_at"
+          : "-published_at",
         });
 
-        const response = await fetch(`/api/ideas?${params.toString()}`, {
+        const API =
+          "https://suitmedia-backend.suitdev.com/api";
+
+        const response = await fetch(
+          `${API}/ideas?${params.toString()}`,
+          {
             headers: {
-                Accept: "application/json",
+            Accept: "application/json",
             },
-        });
+          }
+        );
 
         if (!response.ok) {
             throw new Error(`HTTP ${response.status}`);
