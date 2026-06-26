@@ -1,9 +1,17 @@
 
-.header{
+.header {
+  position: relative;
+
   height: 60vh;
-  width: 100%;
-  background-image: url('https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZcX_CQ4WkCynDc00WaN2An5a88WLexpaMwHicIUjK0OfEqEyx');
+
+  background-image: url("https://media.istockphoto.com/id/1219382595/vector/math-equations-written-on-a-blackboard.jpg?s=612x612&w=0&k=20&c=ShVWsMm2SNCNcIjuWGtpft0kYh5iokCzu0aHPC2fV4A=");
   background-size: cover;
+  background-color: #121212;
+  background-position: center 25%;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+
   clip-path: polygon(0 0, 100% 0%, 100% 72%, 0% 100%);
 }
 
